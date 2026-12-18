@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Canvas.vcxproj" Id="9229c6f3-c930-4328-9d92-cf32c3bbde80" />
+</Solution>
