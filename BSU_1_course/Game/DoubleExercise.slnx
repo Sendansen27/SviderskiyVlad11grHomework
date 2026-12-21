@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DoubleExercise.vcxproj" Id="107cfd25-847a-41ca-988d-89c35715abfb" />
+</Solution>
