@@ -5,7 +5,7 @@
 #include <cmath>
 
 #include "exercises.h"
-
+/*Введение в хедеры*/
 void x_y(int& x, double& y, double& t) 
 {
 	std::cout << "Введите t\n";

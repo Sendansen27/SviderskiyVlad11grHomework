@@ -6,7 +6,7 @@
 #include <cmath>
 const int width = 100;
 const int height = 25;
-
+/*Задание с мольбертом*/
 
 void line_vert(int canvas[][width], int h) {
 	int det = std::rand() % width;

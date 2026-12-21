@@ -5,7 +5,7 @@
 #include <Windows.h>
 #include <cmath>
 
-
+/*Одномерный массив как трёхмерный*/
 
 const int D = 2; 
 const int H = 7; 

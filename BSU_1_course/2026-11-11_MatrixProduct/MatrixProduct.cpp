@@ -6,7 +6,7 @@
 #include <cmath>
 
 const int rows1 = 10, nocols = 1, cols2 = 10;
-
+/*Произведение матриц*/
 void matrix1(int A[][nocols], const int& rows1)
 {
 	int i, k;

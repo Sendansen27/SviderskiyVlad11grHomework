@@ -2,7 +2,7 @@
 #include <Windows.h>
 #include <cmath>
 
-
+/*Введение в функции, задание с умножением*/
 float& mul(float& acc, const float& n)
 {
 	acc *= n;

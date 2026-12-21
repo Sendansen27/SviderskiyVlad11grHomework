@@ -2,7 +2,7 @@
 #include <Windows.h>
 #include "Functions.h"
 #include <cmath>
-
+/*Здесь собраны все нужные файлы для целого задания, чтобы не засорять главный cpp файл*/
 void f1(float& x, float& y)
 {
 	std::cout << "Введите x" << '\n';

@@ -1,6 +1,6 @@
 ﻿#include <iostream>
 #include <Windows.h>
-
+/*задание вывести шахматную доску*/
 int main()
 {
 	SetConsoleCP(65001);

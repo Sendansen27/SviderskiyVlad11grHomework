@@ -1,7 +1,7 @@
 ﻿#include <iostream>
 #include <cctype>
 #include <Windows.h>
-
+/*задание на проверку цветов шахматных клеток*/
 int main() {
     int x, y;
     char a, b;
@@ -31,6 +31,6 @@ int main() {
 
 
 
-    return 0;
+
 
 }
